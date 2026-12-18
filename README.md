@@ -97,6 +97,12 @@ Then delete the folder. Steam → **Verify integrity of game files** also brings
 - Ports 80/443 busy: close whatever is using them (IIS, other web servers) or change `HttpPort` / `HttpsPort` in `server\appsettings.json`.
 - `Game folder not found`: pass the path explicitly, e.g. `install-grid-autosport-mod.cmd 127.0.0.1 "D:\SteamLibrary\steamapps\common\GRID Autosport"`.
 
+## License
+
+This project is licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE).
+
+Bundled third-party components (the server runtime and libraries in `server\`) keep their own licenses.
+
 ## Credits and legal
 
 - Server base: [Berleis/egonet-revival](https://github.com/Berleis/egonet-revival) (GRID Autosport profile added for this package).

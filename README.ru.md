@@ -97,6 +97,12 @@ certutil -delstore Root "Codemasters Online Root CA"
 - Порты 80/443 заняты: закройте то, что их занимает (IIS, другие веб-серверы), или поменяйте `HttpPort` / `HttpsPort` в `server\appsettings.json`.
 - `Game folder not found`: укажите путь вручную, например `install-grid-autosport-mod.cmd 127.0.0.1 "D:\SteamLibrary\steamapps\common\GRID Autosport"`.
 
+## Лицензия
+
+Проект распространяется под **GNU General Public License v3.0**. См. [LICENSE](LICENSE).
+
+Сторонние компоненты в составе `server\` сохраняют собственные лицензии.
+
 ## Благодарности и правовая информация
 
 - Основа сервера: [Berleis/egonet-revival](https://github.com/Berleis/egonet-revival) (профиль GRID Autosport добавлен для этого пакета).
