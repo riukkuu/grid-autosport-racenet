@@ -1,0 +1,9 @@
+# Runtime data (recreated by the server)
+server/data/*
+!server/data/.gitkeep
+server/logs/
+*.log
+elevate.log
+
+# Release archives
+dist/
