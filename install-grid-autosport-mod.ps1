@@ -49,6 +49,11 @@ if ([string]::IsNullOrWhiteSpace($GamePath)) {
 $ScriptPath = $PSCommandPath
 $LogPath = Join-Path (Split-Path -Parent $ScriptPath) "elevate.log"
 
+# Clear Mark-of-the-Web on extracted files so SmartScreen does not block the server executable
+try {
+    Get-ChildItem -LiteralPath (Split-Path -Parent $ScriptPath) -Recurse -File -ErrorAction SilentlyContinue | Unblock-File -ErrorAction SilentlyContinue
+} catch { }
+
 function Write-Log([string]$Message) {
     try {
         Add-Content -LiteralPath $LogPath -Value ("{0:HH:mm:ss} install: {1}" -f (Get-Date), $Message)

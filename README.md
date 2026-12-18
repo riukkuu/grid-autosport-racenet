@@ -93,6 +93,7 @@ Then delete the folder. Steam → **Verify integrity of game files** also brings
 ## Troubleshooting
 
 - A script run without administrator rights does nothing: check `elevate.log` next to the scripts, or right-click the `.cmd` → **Run as administrator**.
+- **SmartScreen / "Windows protected your PC"**: the release is not code-signed, so Windows may warn about the downloaded ZIP or `RaceNetShowdown.Server.exe`. Click **More info → Run anyway**. The scripts clear the Mark-of-the-Web from the extracted files automatically; to do it manually, right-click the ZIP → **Properties → Unblock** before extracting.
 - The server needs .NET 10: install ASP.NET Core Runtime 10.0 and run `run-server.cmd` again.
 - Ports 80/443 busy: close whatever is using them (IIS, other web servers) or change `HttpPort` / `HttpsPort` in `server\appsettings.json`.
 - `Game folder not found`: pass the path explicitly, e.g. `install-grid-autosport-mod.cmd 127.0.0.1 "D:\SteamLibrary\steamapps\common\GRID Autosport"`.
